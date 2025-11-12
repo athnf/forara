@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Untuk Maulida Zahra Zen — Ara, Rumahku.</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+
+    <style>
+        /* Custom Tailwind Configuration for the specified colors */
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'soft-pink': '#EC4899', /* Rose 500 */
+                        'primary-teal': '#14B8A6', /* Teal 500 */
+                        'bg-light': '#FEF3F8', /* Very soft pink background */
+                        'accent-green': '#A7F3D0', /* Light green tosca for subtle accent */
+                        'dark-text': '#1F2937', /* Dark Gray for maximum contrast */
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    boxShadow: {
+                        'soft': '0 15px 30px -8px rgba(236, 72, 153, 0.2), 0 6px 10px -3px rgba(236, 72, 153, 0.1)',
+                    }
+                }
+            }
+        }
+        /* Global Styles & Fixes */
+        body { overflow-x: hidden; }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #FEF3F8; }
+        ::-webkit-scrollbar-thumb { background: #F9A8D4; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #EC4899; }
+        
+        /* Ensure consistent paragraph spacing and line height */
+        .paragraph-card p {
+            margin-bottom: 1.25rem; /* Increased spacing */
+            line-height: 1.7; 
+        }
+        .paragraph-card p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* CRITICAL AOS FIX: Prevents layout collapse before JS execution */
+        [data-aos] {
+            opacity: 1 !important; 
+        }
+    </style>
+</head>
+<body class="bg-bg-light text-gray-800 font-sans leading-relaxed">
+
+    <header class="min-h-screen flex flex-col justify-center items-center text-center p-6 bg-primary-teal text-dark-text shadow-2xl overflow-hidden">
+        <h1 class="text-5xl md:text-7xl font-serif font-extrabold mb-4 tracking-wider" data-aos="fade-up">
+            HALOO ARA
+        </h1>
+        <p class="text-xl md:text-3xl font-light mb-8" data-aos="fade-up" data-aos-delay="400">
+            KAMU UDAH BUKA BARCODENYA YA
+        </p>
+        <div class="bg-white text-dark-text p-6 rounded-3xl shadow-2xl transform hover:scale-105 transition duration-700 w-full max-w-sm" data-aos="zoom-in" data-aos-delay="800">
+            <p class="text-lg md:text-xl font-medium text-gray-500">
+                SEKARANG TANGGAL
+            </p>
+            <p id="current-date" class="text-3xl md:text-5xl font-bold text-dark-text mt-2 font-serif">
+                Loading Tanggal...
+            </p>
+            <p class="text-sm mt-3 text-gray-600">
+                Kamu buka ya Ra.
+            </p>
+        </div>
+        <svg class="w-16 h-16 mt-20 text-soft-pink animate-bounce" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M11.75 16.25a.75.75 0 01-1.06 0l-4-4a.75.75 0 011.06-1.06L11 14.44V3a.75.75 0 011.5 0v11.44l3.25-3.25a.75.75 0 011.06 1.06l-4 4zM12 21a.75.75 0 000-1.5H5a.75.75 0 000 1.5h7z"/>
+        </svg>
+    </header>
+
+    <main class="container mx-auto px-4 py-16 md:py-24 max-w-3xl lg:max-w-4xl">
+
+        <section class="mb-20 md:mb-28 paragraph-card bg-white p-8 md:p-12 rounded-3xl shadow-soft border-t-8 border-soft-pink" data-aos="fade-up">
+            <h2 class="text-3xl md:text-4xl font-serif font-bold text-soft-pink mb-8 text-center">
+                Untuk Maulida Zahra Zen — Ara, seseorang yang pernah aku panggil rumah.
+            </h2>
+            
+            <div class="w-full h-56 mb-8 rounded-xl overflow-hidden shadow-lg flex items-center justify-center relative bg-soft-pink/30">
+                <img src="2.jpeg" onerror="this.onerror=null; this.src='https://placehold.co/800x300/EC4899/ffffff?text=Momen+Pertemuan+di+Pelatihan+Hotel';" alt="" class="w-full h-full object-cover opacity-80">
+            </div>
+
+            <p class="text-lg text-gray-700">
+                Aku masih inget semuanya, dari awal banget.
+                Kita pertama kali ketemu waktu pelatihan hotel — tempat di mana semuanya masih terasa asing dan kaku. Aku masih inget gimana kamu waktu itu: rapi, kalem, dan punya tatapan yang entah kenapa bisa bikin suasana di kelas jadi tenang banget.
+            </p>
+            <p class="text-lg text-gray-700 border-l-4 border-primary-teal pl-4 italic">
+                Aku gak nyangka, dari semua orang di sana, ternyata kamu yang paling nyangkut di pikiranku.
+            </p>
+            <p class="text-lg text-gray-700">
+                Dulu aku cuma mikir, kita bakal sebatas teman satu pelatihan. Tapi waktu berjalan, dan aku mulai sadar... ada sesuatu yang beda. Dari cara kamu ngobrol, tawa kecil kamu, sampai gimana kamu bisa bikin hari-hari berat di pelatihan jadi terasa ringan.
+                Setiap kali jam istirahat, setiap kali liat kamu duduk sambil nyatet atau ngobrol, aku cuma bisa mikir, “Gila, kalau bisa, aku pengen deket terus sama dia.”
+            </p>
+        </section>
+
+        <section class="mb-20 md:mb-28 paragraph-card bg-white p-8 md:p-12 rounded-3xl shadow-soft border-t-8 border-primary-teal" data-aos="fade-up" data-aos-delay="200">
+            <h2 class="text-3xl md:text-4xl font-serif font-bold text-primary-teal mb-8 text-center">
+                Arah yang Berbeda, Semangat yang Sama
+            </h2>
+            
+            <div class="w-full h-56 mb-8 rounded-xl overflow-hidden shadow-lg flex items-center justify-center relative bg-primary-teal/30">
+                <img src="1.jpeg" onerror="this.onerror=null; this.src='https://placehold.co/800x300/14B8A6/ffffff?text=Momen+Kelulusan+dan+Kebanggaan';" alt="" class="w-full h-full object-cover opacity-80">
+            </div>
+
+            <p class="text-lg text-gray-700">
+                Sampai akhirnya kita makin dekat. Dari chat kecil, candaan receh, sampai mulai saling nyari satu sama lain. Dan dari situ, hidup aku berubah.
+                Tiap hari rasanya punya makna baru. Tiap pagi ada semangat baru — cuma karena tahu aku bakal ketemu kamu di pelatihan.
+            </p>
+            <p class="text-lg text-gray-700">
+                Aku gak akan lupa momen pertama kita mulai saling terbuka. Yang awalnya canggung, lama-lama jadi nyaman. Dan dari situ, segalanya mulai berjalan.
+            </p>
+            <p class="text-lg text-gray-700 font-semibold border-l-4 border-soft-pink pl-4">
+                Kita lulus. Waktu itu aku bangga banget liat kamu.
+                Kamu kerja keras, disiplin, dan kamu cocok banget jadi Front Office di Travello. Aku tahu kamu bakal sukses. Tapi di balik rasa bangga itu, aku juga takut… karena aku tahu, mulai dari situ kita bakal beda arah.
+                Aku di hotel lain, kamu di tempat lain. Tapi aku percaya jarak gak akan ngalahin rasa.
+            </p>
+        </section>
+
+        <section class="mb-20 md:mb-28 paragraph-card bg-accent-green/30 p-8 md:p-12 rounded-3xl shadow-soft border-4 border-accent-green" data-aos="zoom-in">
+            <h2 class="text-3xl font-serif font-bold text-primary-teal mb-8 text-center">
+                Bukan Nyerah, Tapi Berjuang Sungguhan
+            </h2>
+            
+            <div class="grid md:grid-cols-2 gap-8 items-start">
+                <div>
+                    <p class="text-lg text-gray-700">
+                        Cuma ternyata, hidup gak sesederhana itu.
+                        Aku mulai ngerasa berat waktu sadar aku harus keluar dari hotel. Aku gak bisa terus di sana karena gak digaji, dan aku harus muter otak buat cari uang.
+                    </p>
+                    <p class="mt-4 text-lg text-gray-700 font-semibold italic border-l-4 border-primary-teal pl-4">
+                        Tapi, Ara... aku keluar bukan karena nyerah. Aku keluar karena aku pengen tetep bisa nemenin kamu, ngajak kamu ke mana aja, dan buktiin kalau aku bisa jadi cowok yang gak cuma ngomong manis, tapi juga berjuang sungguhan buat kamu.
+                    </p>
+                    <p class="mt-4 text-lg text-gray-700">
+                         Fase itu... gila banget. Capek, kerja siang malam, kadang cuma tidur dua jam. Tapi tiap kali pegang uang, pikiranku cuma satu: “Gimana caranya aku bisa bikin dia seneng?”
+                    </p>
+                </div>
+                <div class="flex flex-col items-center">
+                    <div class="w-full h-48 bg-soft-pink/30 rounded-xl shadow-lg overflow-hidden flex items-center justify-center relative">
+                        <img src="3.jpeg" onerror="this.onerror=null; this.src='https://placehold.co/400x200/EC4899/ffffff?text=Mencari+Jalan+Lain';" alt="" class="w-full h-full object-cover opacity-80">
+                        <span class="absolute text-xl font-semibold text-white">Kerja Siang Malam</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-20 md:mb-28" data-aos="fade-up">
+            <h2 class="text-3xl md:text-4xl font-serif font-extrabold text-soft-pink text-center mb-10">
+                Kenangan yang Akan Kusimpan Selamanya
+            </h2>
+            <div class="grid md:grid-cols-3 gap-6">
+
+                <div class="bg-white p-6 rounded-2xl shadow-lg border-b-4 border-soft-pink transform hover:shadow-xl transition duration-300 h-full flex flex-col" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-full h-48 mb-4 bg-soft-pink/10 rounded-lg overflow-hidden flex items-center justify-center">
+                        <img src="4.jpeg" onerror="this.onerror=null; this.src='https://placehold.co/400x300/EC4899/ffffff?text=Sentinel+Game';" alt="" class="w-full h-full object-cover opacity-80">
+                    </div>
+                    <p class="text-lg text-gray-700 flex-grow">
+                        Aku inget waktu aku ajak kamu ke Sentinel — tempat kita main game bareng, ketawa kayak anak kecil, dan lupa sejenak sama dunia kerja.
+                    </p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-lg border-b-4 border-primary-teal transform hover:shadow-xl transition duration-300 h-full flex flex-col" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-full h-48 mb-4 bg-primary-teal/10 rounded-lg overflow-hidden flex items-center justify-center">
+                        <img src="5.jpeg" onerror="this.onerror=null; this.src='https://placehold.co/400x300/14B8A6/ffffff?text=HP+Nyala+Lagi';" alt="" class="w-full h-full object-cover opacity-80">
+                    </div>
+                    <p class="text-lg text-gray-700 flex-grow">
+                        Atau waktu aku maksa ngejar target kerja segila-gilanya cuma biar bisa benerin HP kamu dalam semalam. Semua capek hilang waktu liat kamu senyum karena HP kamu udah nyala lagi.
+                    </p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-lg border-b-4 border-soft-pink transform hover:shadow-xl transition duration-300 h-full flex flex-col" data-aos="fade-up" data-aos-delay="500">
+                    <div class="w-full h-48 mb-4 bg-soft-pink/10 rounded-lg overflow-hidden flex items-center justify-center">
+                        <img src="6.jpeg" onerror="this.onerror=null; this.src='https://placehold.co/400x300/EC4899/ffffff?text=Dufan+Penuh+Tawa';" alt="" class="w-full h-full object-cover opacity-80">
+                    </div>
+                    <p class="text-lg text-gray-700 flex-grow">
+                        Dan Dufan… hari itu gak akan pernah aku lupain. Hari di mana aku ngabisin hampir semua gajiku, tapi gak ngerasa rugi sedikit pun. Karena buat aku, itu hari yang sempurna.
+                        <span class="font-bold block mt-2 text-soft-pink">Aku inget banget waktu kamu pegang tanganku sambil ketawa. Momen itu akan terus aku simpan selamanya.</span>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-20 md:mb-28 paragraph-card p-8 md:p-12 bg-soft-pink/10 rounded-3xl shadow-inner border border-soft-pink/30" data-aos="flip-up">
+            <h2 class="text-3xl font-serif font-bold text-soft-pink mb-8 text-center">
+                Fase Perubahan dan Sebuah Akhir yang Harus Diterima
+            </h2>
+            <div class="md:w-3/4 mx-auto text-center">
+                <p class="text-lg text-gray-700 italic font-serif">
+                    Tapi ternyata, gak semua yang indah bisa bertahan.
+                </p>
+                <p class="text-lg text-gray-700 mt-4">
+                    Aku mulai berubah — terlalu banyak mikir, terlalu sering salah paham, dan terlalu sibuk nyari perkara kecil yang gak penting.
+                    Aku tahu aku manipulatif, egois, dan pengen selalu dimengerti, padahal aku sendiri sering gak ngerti kamu.
+                </p>
+                <p class="text-lg text-gray-700 mt-4">
+                    Pelan-pelan kamu mulai capek. Aku bisa liat dari nada bicara kamu, dari respon kamu yang makin dingin, dari caramu tetap sabar walau aku sering bikin masalah kecil jadi besar.
+                </p>
+                <p class="text-2xl font-extrabold text-soft-pink mt-6 tracking-wide" data-aos="zoom-in" data-aos-delay="400">
+                    Sampai akhirnya... kita putus.
+                </p>
+                <p class="mt-4 text-lg text-gray-700 italic">
+                    Tapi anehnya, aku masih aja anter jemput kamu. Masih nyari kamu. Masih minta kejelasan, padahal aku tahu jawabannya udah jelas.
+                    Mungkin aku cuma belum siap kehilangan kamu sepenuhnya.
+                    Dan sekarang, waktu udah nunjukin kalau aku harus benar-benar berhenti, aku cuma pengen bilang satu hal:
+                </p>
+            </div>
+        </section>
+
+        <section class="mb-20 md:mb-28 bg-white text-dark-text p-10 md:p-16 rounded-3xl shadow-2xl border-b-8 border-primary-teal" data-aos="fade-up" data-aos-delay="100">
+            <h2 class="text-3xl md:text-4xl font-serif font-extrabold text-center mb-10 text-primary-teal">
+                Terima Kasih, Ara.
+            </h2>
+            
+            <div class="space-y-4 md:w-3/4 mx-auto text-xl font-medium">
+                <div class="flex items-start text-dark-text" data-aos="fade-right" data-aos-delay="300">
+                    <svg class="w-6 h-6 mr-3 mt-1 text-soft-pink flex-shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                    Terima kasih udah datang ke hidup aku.
+                </div>
+                <div class="flex items-start text-dark-text" data-aos="fade-right" data-aos-delay="500">
+                    <svg class="w-6 h-6 mr-3 mt-1 text-soft-pink flex-shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                    Terima kasih udah sabar banget, bahkan di saat aku paling nyebelin.
+                </div>
+                <div class="flex items-start text-dark-text" data-aos="fade-right" data-aos-delay="700">
+                    <svg class="w-6 h-6 mr-3 mt-1 text-soft-pink flex-shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                    Terima kasih udah ngajarin aku arti ketulusan.
+                </div>
+                <div class="flex items-start text-dark-text" data-aos="fade-right" data-aos-delay="900">
+                    <svg class="w-6 h-6 mr-3 mt-1 text-soft-pink flex-shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                    Terima kasih udah pernah percaya, pernah sayang, pernah ngasih tempat buat aku di hidup kamu.
+                </div>
+            </div>
+
+            <p class="mt-10 text-center text-lg italic text-gray-600" data-aos="fade-up" data-aos-delay="1100">
+                Aku tahu, mungkin besok terakhir kali aku bisa anter kamu — ke hotel tempat kamu kerja, sambil balikin barang-barang kita masing-masing. Dan setelah itu… selesai. Gak akan ada lagi aku dan kamu.
+            </p>
+        </section>
+
+        <section class="p-8 md:p-12 bg-white rounded-3xl shadow-soft" data-aos="fade-up">
+            <h2 class="text-3xl font-serif font-bold text-soft-pink mb-8 text-center">
+                Doa dan Harapan Terakhir
+            </h2>
+            
+            <div class="grid md:grid-cols-2 gap-8 items-start">
+                <div class="paragraph-card">
+                    <p class="text-lg text-gray-700">
+                        Tapi meskipun begitu, aku janji, aku bakal terus doain kamu dari jauh.
+                        Semoga kamu sukses di Travello. Jadi FO paling hebat, paling ramah, dan paling disayang tamu. Semoga semua perjuangan kamu terbayar lunas.
+                    </p>
+                    <p class="text-lg text-gray-700">
+                        Aku cuma pengen kamu tahu satu hal — aku gak pernah nyesel kenal kamu.
+                        Walaupun banyak salah, walaupun akhirnya begini, aku tetap bersyukur semesta sempat ngasih aku kesempatan buat punya kamu, walau cuma sebentar.
+                    </p>
+                    <p class="text-lg text-gray-700 font-medium">
+                        Aku gak akan ganggu kamu lagi, gak akan nyari tahu, gak akan maksa.
+                        Aku tahu, cinta sejati kadang justru nunjukin diri lewat kemampuan buat ikhlas.
+                    </p>
+                </div>
+                <div class="flex flex-col items-center">
+                    <div class="w-full h-48 mb-4 bg-accent-green/30 rounded-xl shadow-lg overflow-hidden flex items-center justify-center relative">
+                        <img src="7.jpeg" onerror="this.onerror=null; this.src='https://placehold.co/400x200/A7F3D0/000000?text=Ikhlas+dan+Doa';" alt="" class="w-full h-full object-cover opacity-80">
+                    </div>
+                    <p class="text-lg text-gray-700 italic text-center">
+                        Tapi kalau suatu hari nanti, di tengah semua kesibukan kamu, kamu tiba-tiba inget masa-masa itu... aku cuma pengen kamu tahu, itu semua tulus. Gak ada satu pun yang palsu.
+                    </p>
+                </div>
+            </div>
+
+            <div class="mt-10 p-6 md:p-8 bg-soft-pink/20 rounded-2xl border-2 border-soft-pink/50 text-center" data-aos="zoom-in" data-aos-delay="300">
+                <p class="text-xl md:text-2xl font-semibold text-soft-pink mb-2 font-serif">
+                    Aku bakal berubah, bukan buat bikin kamu balik, tapi buat aku sendiri.
+                </p>
+                <p class="text-lg text-gray-700 italic">
+                    Biar kalau suatu hari semesta ngebawa kita ketemu lagi, kamu bisa liat versi aku yang baru: versi yang tenang, dewasa, dan gak manipulatif lagi.
+                </p>
+            </div>
+
+            <p class="mt-8 text-lg text-center text-gray-700">
+                Kamu gak akan pernah tahu seberapa besar pengaruh kamu di hidup aku, Ara.
+                Tapi aku harap kamu tahu, kamu bakal selalu jadi bagian dari cerita yang gak akan pernah aku hapus — meskipun bab-nya udah selesai.
+            </p>
+
+            <h3 class="text-5xl font-extrabold font-serif text-primary-teal text-center mt-10" data-aos="zoom-in" data-aos-delay="700">
+                Good luck, Ara.
+            </h3>
+        </section>
+
+    </main>
+
+    <footer class="bg-primary-teal/95 text-white p-10 mt-20 text-center shadow-inner shadow-primary-teal/50">
+        <p class="text-lg font-light" data-aos="fade-up">
+            Aku gak akan ngirim pesan lagi, gak akan nyari kamu, gak akan ganggu.
+        </p>
+        <p class="text-xl font-medium mt-3" data-aos="fade-up" data-aos-delay="200">
+            Tapi kalau suatu sore kamu ngerasa angin lewat pelan dan tiba-tiba keinget seseorang — itu aku, yang masih diam-diam sayang dari jauh.
+        </p>
+        <p class="mt-6 text-2xl font-bold font-serif" data-aos="fade-up" data-aos-delay="400">
+            Terima kasih udah pernah jadi rumah.
+        </p>
+        <p class="mt-2 text-3xl md:text-4xl font-extrabold text-soft-pink tracking-wider font-serif" data-aos="fade-up" data-aos-delay="600">
+            — Najib.
+        </p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 1200,
+            once: true,
+            mirror: false
+        });
+
+        // Function to set the current date in Indonesian format
+        function setDynamicDate() {
+            const dateElement = document.getElementById('current-date');
+            if (dateElement) {
+                const today = new Date();
+                const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+                let formattedDate = today.toLocaleDateString('id-ID', options);
+                
+                formattedDate = formattedDate.split(' ').map((word, index) => {
+                    // Capitalize the first word (day) and the month name
+                    if (index === 0 || index === 2) {
+                        return word.charAt(0).toUpperCase() + word.slice(1);
+                    }
+                    return word;
+                }).join(' ');
+                
+                dateElement.textContent = formattedDate;
+            }
+        }
+
+        // Run the function when the window loads
+        window.onload = setDynamicDate;
+    </script>
+</body>
+</html>
